@@ -1,0 +1,19 @@
+install windows 11
+
+
+wget -O- https://ia801504.us.archive.org/34/items/windows-11byronit/Windows11byronit.gz | gunzip | dd of=/dev/vda
+
+
+
+VNC login
+
+Noob@12345678
+
+
+
+
+remote disktop login
+
+
+User - joker20047@outlook.com
+Pass - Noob@123
