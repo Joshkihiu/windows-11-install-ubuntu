@@ -17,3 +17,9 @@ remote disktop login
 
 User - joker20047@outlook.com
 Pass - Noob@123
+
+open cmd/powershell as admin then
+create yooh acc
+net user Username Password /add
+net localgroup "Remote Desktop Users" Username /add
+net localgroup administrators Username /add
